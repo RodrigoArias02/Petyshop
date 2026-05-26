@@ -1,0 +1,34 @@
+.footer{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    font-size: 1.3rem;
+}
+.footer .footer-article_texts{
+    display: flex;
+    gap: 20px;
+    padding: 0px 30px;
+    color: white;
+}
+.footer .footer-article_texts p a{
+    color: white;
+    text-decoration: none;
+    width: 100%;
+    text-align: center;
+}
+.footer .footer-article_icons{
+    padding: 0px 30px;
+}
+.footer .footer-article_icons span{
+    background: #ffffff;
+    border-radius: 50%;
+    padding: 5px;
+    margin: 0px 10px;
+    font-size: 1.2rem;
+}
+.footer .footer-article_icons span a{
+    color: #563B20;
+ 
+}

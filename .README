@@ -1,0 +1,46 @@
+# 🐾 Petyshop Landing Page
+
+Landing page estática diseñada para una pet shop enfocada en servicios de grooming y cuidado de mascotas.
+
+## ✨ Características
+
+- Diseño moderno y atractivo
+- Landing page responsive
+- Secciones informativas y visuales
+- Interfaz enfocada en experiencia de usuario
+- Optimización visual con imágenes y estilos personalizados
+
+## 🛠️ Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📸 Vista previa
+
+Página principal con:
+- Hero section llamativa
+- Información sobre servicios
+- Estadísticas del negocio
+- Botones de acción
+- Diseño cálido orientado al rubro mascotas
+
+## 🎯 Objetivo del proyecto
+
+Practicar:
+- Maquetación web
+- Diseño UI
+- Responsive Design
+- Organización de componentes visuales
+- Creación de landing pages modernas
+
+## 🚀 Demo
+
+Podés ver el proyecto aquí:  
+[Agregar link de GitHub Pages o deploy]
+
+## 📂 Instalación
+
+1. Clonar el repositorio
+```bash
+git clone https://github.com/RodrigoArias02/Petyshop.git
